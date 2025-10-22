@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fabri_moiv2az\\Downloads\\ProgramacionPracticas\\Semana1\\SegundoIntentoConString\\T2COLAS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F549137-D94D-4843-ADEB-43CB4C884A1B}|T2COLAS\\T2COLAS.csproj|c:\\users\\fabri_moiv2az\\downloads\\programacionpracticas\\semana1\\segundointentoconstring\\t2colas\\t2colas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F549137-D94D-4843-ADEB-43CB4C884A1B}|T2COLAS\\T2COLAS.csproj|solutionrelative:t2colas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F549137-D94D-4843-ADEB-43CB4C884A1B}|T2COLAS\\T2COLAS.csproj|C:\\Users\\fabri_moiv2az\\Downloads\\ProgramacionPracticas\\Semana1\\SegundoIntentoConString\\T2COLAS\\t2colas\\nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F549137-D94D-4843-ADEB-43CB4C884A1B}|T2COLAS\\T2COLAS.csproj|solutionrelative:t2colas\\nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F549137-D94D-4843-ADEB-43CB4C884A1B}|T2COLAS\\T2COLAS.csproj|C:\\Users\\fabri_moiv2az\\Downloads\\ProgramacionPracticas\\Semana1\\SegundoIntentoConString\\T2COLAS\\t2colas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9F549137-D94D-4843-ADEB-43CB4C884A1B}|T2COLAS\\T2COLAS.csproj|solutionrelative:t2colas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F549137-D94D-4843-ADEB-43CB4C884A1B}|T2COLAS\\T2COLAS.csproj|C:\\Users\\fabri_moiv2az\\Downloads\\ProgramacionPracticas\\Semana1\\SegundoIntentoConString\\T2COLAS\\t2colas\\clase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F549137-D94D-4843-ADEB-43CB4C884A1B}|T2COLAS\\T2COLAS.csproj|solutionrelative:t2colas\\clase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\fabri_moiv2az\\Downloads\\ProgramacionPracticas\\Semana1\\SegundoIntentoConString\\T2COLAS\\T2COLAS\\Form1.cs",
+              "RelativeDocumentMoniker": "T2COLAS\\Form1.cs",
+              "ToolTip": "C:\\Users\\fabri_moiv2az\\Downloads\\ProgramacionPracticas\\Semana1\\SegundoIntentoConString\\T2COLAS\\T2COLAS\\Form1.cs",
+              "RelativeToolTip": "T2COLAS\\Form1.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAA0wEkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T01:35:17.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Clase.cs",
+              "DocumentMoniker": "C:\\Users\\fabri_moiv2az\\Downloads\\ProgramacionPracticas\\Semana1\\SegundoIntentoConString\\T2COLAS\\T2COLAS\\Clase.cs",
+              "RelativeDocumentMoniker": "T2COLAS\\Clase.cs",
+              "ToolTip": "C:\\Users\\fabri_moiv2az\\Downloads\\ProgramacionPracticas\\Semana1\\SegundoIntentoConString\\T2COLAS\\T2COLAS\\Clase.cs",
+              "RelativeToolTip": "T2COLAS\\Clase.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAcwFoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T01:21:17.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Nodo.cs",
+              "DocumentMoniker": "C:\\Users\\fabri_moiv2az\\Downloads\\ProgramacionPracticas\\Semana1\\SegundoIntentoConString\\T2COLAS\\T2COLAS\\Nodo.cs",
+              "RelativeDocumentMoniker": "T2COLAS\\Nodo.cs",
+              "ToolTip": "C:\\Users\\fabri_moiv2az\\Downloads\\ProgramacionPracticas\\Semana1\\SegundoIntentoConString\\T2COLAS\\T2COLAS\\Nodo.cs",
+              "RelativeToolTip": "T2COLAS\\Nodo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T01:18:27.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\fabri_moiv2az\\Downloads\\ProgramacionPracticas\\Semana1\\SegundoIntentoConString\\T2COLAS\\T2COLAS\\Form1.cs",
+              "RelativeDocumentMoniker": "T2COLAS\\Form1.cs",
+              "ToolTip": "C:\\Users\\fabri_moiv2az\\Downloads\\ProgramacionPracticas\\Semana1\\SegundoIntentoConString\\T2COLAS\\T2COLAS\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "T2COLAS\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T01:14:12.326Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

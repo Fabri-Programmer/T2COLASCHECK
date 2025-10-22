@@ -1,0 +1,10 @@
+C:\Users\fabri_moiv2az\Downloads\ProgramacionPracticas\Semana1\SegundoIntentoConString\T2COLAS\T2COLAS\bin\Debug\T2COLAS.exe.config
+C:\Users\fabri_moiv2az\Downloads\ProgramacionPracticas\Semana1\SegundoIntentoConString\T2COLAS\T2COLAS\bin\Debug\T2COLAS.exe
+C:\Users\fabri_moiv2az\Downloads\ProgramacionPracticas\Semana1\SegundoIntentoConString\T2COLAS\T2COLAS\bin\Debug\T2COLAS.pdb
+C:\Users\fabri_moiv2az\Downloads\ProgramacionPracticas\Semana1\SegundoIntentoConString\T2COLAS\T2COLAS\obj\Debug\T2COLAS.csproj.AssemblyReference.cache
+C:\Users\fabri_moiv2az\Downloads\ProgramacionPracticas\Semana1\SegundoIntentoConString\T2COLAS\T2COLAS\obj\Debug\T2COLAS.Form1.resources
+C:\Users\fabri_moiv2az\Downloads\ProgramacionPracticas\Semana1\SegundoIntentoConString\T2COLAS\T2COLAS\obj\Debug\T2COLAS.Properties.Resources.resources
+C:\Users\fabri_moiv2az\Downloads\ProgramacionPracticas\Semana1\SegundoIntentoConString\T2COLAS\T2COLAS\obj\Debug\T2COLAS.csproj.GenerateResource.cache
+C:\Users\fabri_moiv2az\Downloads\ProgramacionPracticas\Semana1\SegundoIntentoConString\T2COLAS\T2COLAS\obj\Debug\T2COLAS.csproj.CoreCompileInputs.cache
+C:\Users\fabri_moiv2az\Downloads\ProgramacionPracticas\Semana1\SegundoIntentoConString\T2COLAS\T2COLAS\obj\Debug\T2COLAS.exe
+C:\Users\fabri_moiv2az\Downloads\ProgramacionPracticas\Semana1\SegundoIntentoConString\T2COLAS\T2COLAS\obj\Debug\T2COLAS.pdb
